@@ -32,7 +32,7 @@ Saturdays and Sundays:
 
 - Standards for each period:
     - Bolded red: 10 minutes or better
-    - Medium red: 15 minutes or better
+    - Medium red: 20 minutes or better
     - thin red: 30 minutes or better
     - dotted red: all others
 
