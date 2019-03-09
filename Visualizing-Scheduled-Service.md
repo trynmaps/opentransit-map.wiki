@@ -11,7 +11,7 @@ Concept:
 
 Phase 1:
 
-This phase involves generating a map for each service period. An overall system map will be part of phase 2.
+This phase involves generating a map for each service period based on GTFS files. It also includes selecting a past GTFS from the list. An overall system map will be part of phase 2.
 
 Weekdays:
 
